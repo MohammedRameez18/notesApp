@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+
+    <!-- css file  -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- fontawesome cdn  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+<body>
+    
+    <div class="container">
+
+        <div class="total-notes">
+            
+        </div>
+
+        <div class="content notes-content">
+            <div class="card">
+                <span class="delete"><i class="fa-solid fa-trash"></i></span>
+
+                <div class="card-text">
+                    <h3>Title</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis ipsa 
+                        blanditiis dignissimos veritatis optio dolore nesciunt molestiae incidunt at delectus.</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="btn modal-btn"><i class="fa-solid fa-plus"></i></button>
+    </div>
+
+
+    <!-- modal  -->
+     <div class="modal" id="modal">
+        <span class="close"><i class="fa-solid fa-xmark"></i></span>
+
+        <h1>Add your note</h1>
+
+        <div class="input-group">
+            <input type="text" class="note_title" id="note_title" placeholder="Title">
+            <textarea name="note_desc" id="note_desc" class="note_desc" placeholder="Description"></textarea>
+
+            <div class="btns">
+                <button class="btn addNote">Add</button>
+            </div>
+        </div>
+     </div>
+    
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --green:#33FF57;
+}
+html{
+    font-size: 62.5%;
+}
+
+body{
+    position: relative;
+    font-family: sans-serif;
+}
+.btn{
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.container{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+.container .total-notes{
+    position: absolute;
+    top: 2rem;
+    right: 3rem;
+    color: #fff;
+    font-size: 5rem;
+    font-weight: 500;
+}
+.container .content{
+    width: 100%;
+    margin: 0 auto;
+    height: 600px;
+    overflow-y: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.container .notes-content .no-notes{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    color: gray;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.container .content .card{
+    position: relative;
+    width: 35rem;
+    height: 25rem;
+    background: #fff;
+    border-radius: 10px;
+    padding: 2rem;
+    overflow-y: auto;
+}
+.container .card .delete{
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+    font-size: 2rem;
+    color: tomato;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.container .card .card-text{
+    margin: 2rem 0;
+}
+.container .card .card-text h3{
+    font-size: 2.5rem;
+    color: #222;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.container .card .card-text p{
+    margin: 2rem 0;
+    font-size: 1.5rem;
+    color: gray;
+    font-weight: 400;
+    line-height: 2.5rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+.container .modal-btn{
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    background: var(--green);
+    color: #fff;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: 0.4s;
+}
+.container .modal-btn.active{
+    transform: rotate(45deg);
+}
+.modal{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40%;
+    height: auto;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    z-index: 10;
+    display: none; /* hide modal by default */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+.modal.active{
+    display: flex;
+}
+.modal .close{
+    position: absolute;
+    top: 1rem;
+    right: 2rem;
+    font-size: 2.5rem;
+    color: tomato;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.modal h1{
+    font-size: 2rem;
+    color: #222;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+
+.modal .input-group{
+    width: 100%;
+    margin: 2rem 0;
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+}
+.modal .input-group input,
+.modal .input-group textarea{
+    padding: 1rem;
+    width: 100%;
+    height: 4.5rem;
+    border: 1.5px solid #ddd;
+    outline: none;
+    font-size: 1.5rem;
+    color: gray;
+    font-weight: 400;
+    border-radius: 5px;
+}
+.modal .input-group input::placeholder,
+.modal .input-group textarea::placeholder{
+    font-size: 1.5rem;
+    color: gray;
+    font-weight: 500;
+    text-transform: capitalize;
+}
+.modal .input-group textarea{
+    height: 20rem;
+}
+.modal .input-group input:focus,
+.modal .input-group textarea:focus{
+    border-color: var(--green);
+}
+.modal .input-group .btns .btn{
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 15rem;
+    padding: 1rem;
+    background: var(--green);
+    color: #fff;
+    font-size: 1.7rem;
+    font-weight: 500;
+    text-transform: capitalize;
+    border-radius: 20px;
+}
+
+@media (max-width:1200px) {
+    .container .content .card{
+        width: 50%;
+    }
+}
+
+@media (max-width:991px) {
+    .modal{
+        width: 60%;
+    }
+}
+
+@media (max-width:768px) {
+    html{
+        font-size: 58.5%;
+    }
+    .modal{
+        width: 80%;
+    }
+    .container .content .card{
+        width: 100%;
+    }
+}
